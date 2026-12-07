@@ -7,7 +7,7 @@
 <body>
     <header>
     <div class="logo-container">
-        <img width="1254" height="1254" alt="logo memora" src="https://github.com/user-attachments/assets/db52f0b7-73d7-4a10-a848-74474b6bbd09"/>
+        <img width="300" height="300" alt="logo memora" src="https://github.com/user-attachments/assets/db52f0b7-73d7-4a10-a848-74474b6bbd09"/>
         <h1>MEMORA</h1>
     </div>
         <nav>
