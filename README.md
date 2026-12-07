@@ -14,10 +14,10 @@
             <a href="#contact">Contact</a>
         </nav>
     </header>
-    <div class="logo-container">
+    <section id="home">
+        <div class="hero-logo">
         <img width="300" height="300" alt="logo memora" src="https://github.com/user-attachments/assets/db52f0b7-73d7-4a10-a848-74474b6bbd09"/>
     </div>
-    <section id="home">
         <h2>Ceritamu, Charm-mu.</h2>
         <p>Handmade charms made with love.</p>
     </section>
