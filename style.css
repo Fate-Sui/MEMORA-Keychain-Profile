@@ -4,23 +4,56 @@
    MEMORA - COMPANY PROFILE
 ========================= */
 
-/* LOGO */
-.logo-container {
+/* HERO LOGO */
+
+.hero-logo {
     display: flex;
+    justify-content: center;
     align-items: center;
-    gap: 12px;
+    margin-bottom: 20px;
 }
 
-.logo-container img {
-    width: 50px;
-    height: 50px;
+.hero-logo img {
+    width: 150px;
+    height: 150px;
     object-fit: contain;
+    transition: 0.4s;
 }
 
-.logo-container h1 {
-    color: #d98c9c;
-    font-size: 25px;
-    letter-spacing: 3px;
+/* LOGO HOVER EFFECT */
+
+.hero-logo img:hover {
+    transform: scale(1.1) rotate(5deg);
+}
+
+#home {
+    min-height: 85vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 50px 20px;
+
+    background: linear-gradient(
+        135deg,
+        #fff0f1,
+        #fffaf5,
+        #fce8e9
+    );
+}
+
+#home h2 {
+    font-size: clamp(40px, 7vw, 75px);
+    color: #c77d8d;
+    margin-bottom: 5px;
+}
+
+#home p {
+    font-size: 20px;
+    color: #806b66;
 }
 
 /* GLOBAL */
