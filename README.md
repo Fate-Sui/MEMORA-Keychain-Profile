@@ -30,7 +30,7 @@
         <h2>Our Products</h2>
         <p>Basic - Rp8.000</p>
         <p>Beads - Rp10.000</p>
-        <p>Custom - Coming soon/p>
+        <p>Custom - Coming soon</p>
     </section>
     <section id="contact"><
         <h2>Contact Us</h2>
