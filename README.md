@@ -32,7 +32,7 @@
         <p>Beads - Rp10.000</p>
         <p>Custom - Coming soon</p>
     </section>
-    <section id="contact"><
+    <section id="contact">
         <h2>Contact Us</h2>
         <p>Temukan charm favoritmu bersama MEMORA!</p>
     </section>
