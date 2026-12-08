@@ -15,7 +15,7 @@
         </nav>
     </header>
     <section id="home">
-        <div class="hero-logo">
+    <div class="hero-logo">
        <img width="1000" height="700" alt="logo MEMORA" src="https://github.com/user-attachments/assets/f2436ba7-3d68-4edc-8a66-7b586999af9a" />
     </div>
         <h2>Ceritamu, Charm-mu.</h2>
