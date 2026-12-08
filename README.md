@@ -31,8 +31,11 @@
     </section>
     <section id="products">
         <h2>Our Products</h2>
-        <p>Basic - Rp8.000</p>
-        <p>Beads - Rp10.000</p>
+        <p>Basic - Rp5.000</p>
+        <p>
+            <img alt="contoh beads" src="https://github.com/user-attachments/assets/c1d7d837-a6f4-4023-acb9-3bb14dca41df" />
+            Beads - Rp15.000
+        </p>
         <p>Custom - Coming soon</p>
     </section>
     <section id="contact">
