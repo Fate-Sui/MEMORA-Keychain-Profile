@@ -16,7 +16,7 @@
     </header>
     <section id="home">
         <div class="hero-logo">
-        <img width="300" height="300" alt="logo memora" src="https://github.com/user-attachments/assets/db52f0b7-73d7-4a10-a848-74474b6bbd09"/>
+       <img width="400" height="300" alt="logo MEMORA" src="https://github.com/user-attachments/assets/f2436ba7-3d68-4edc-8a66-7b586999af9a" /
     </div>
         <h2>Ceritamu, Charm-mu.</h2>
         <p>Handmade charms made with love.</p>
