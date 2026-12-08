@@ -1,5 +1,3 @@
-
-
 /* =========================
    MEMORA - COMPANY PROFILE
 ========================= */
@@ -215,6 +213,11 @@ footer {
 }
 
 /* KHUSUS HP (laptop tidak terpengaruh) */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
 @media (max-width: 768px) {
 
     header {
