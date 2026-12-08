@@ -37,7 +37,8 @@
     </section>
     <section id="contact">
         <h2>Contact Us</h2>
-        <p>Temukan charm favoritmu bersama MEMORA!</p>
+        <p>WhatsApp    : 081313421167 (Rey)</p>
+        <p>Instagram   : @keychain_memora</p>
     </section>
     <footer>
         <p>© 2026 MEMORA. All Rights Reserved.</p>
