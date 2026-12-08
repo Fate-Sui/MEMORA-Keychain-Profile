@@ -208,23 +208,43 @@ footer {
         opacity: 0;
         transform: translateY(25px);
     }
-
     to {
         opacity: 1;
         transform: translateY(0);
     }
-/* RESPONSIVE DESIGN */
+}
+
+/* KHUSUS HP (laptop tidak terpengaruh) */
 @media (max-width: 768px) {
 
     header {
         flex-direction: column;
-        gap: 15px;
+        gap: 12px;
+        padding: 15px 5%;
+    }
+
+    header h1 {
+        font-size: 27px;
     }
 
     nav {
-        gap: 15px;
         flex-wrap: wrap;
         justify-content: center;
+        gap: 8px 16px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .hero-logo img {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+    }
+
+    #home h2 {
+        font-size: 30px;
     }
 
     section {
@@ -233,60 +253,7 @@ footer {
 
     #products p {
         display: block;
-
-
-
-/* HEADER DESKTOP */
-header {
-    width: 100%;
-    max-width: 100%;
-    padding: 20px;
-    text-align: center;
-}
-
-header h1 {
-    font-size: 36px;
-    margin-bottom: 15px;
-}
-
-/* NAVBAR */
-header nav {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 20px;
-    width: 100%;
-}
-
-header nav a {
-    text-decoration: none;
-}
-
-/* KHUSUS HP */
-@media screen and (max-width: 768px) {
-
-    header {
-        width: 100%;
-        padding: 15px 10px;
-    }
-
-    header h1 {
-        font-size: 27px;
-        margin-bottom: 15px;
-        text-align: center;
-    }
-
-    header nav {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 8px 14px;
-        padding: 0;
-    }
-
-    header nav a {
-        font-size: 13px;
-        padding: 5px;
+        margin: 12px auto;
+        max-width: 260px;
     }
 }
