@@ -182,6 +182,40 @@ section h2 {
 #products p:hover {
     transform: translateY(-10px);
     box-shadow: 0 12px 25px rgba(100, 60, 50, 0.15);
+   .catalog {
+    width: 100%;
+    margin-top: 40px;
+    text-align: center;
+}
+
+.catalog h3 {
+    color: #c77d8d;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.catalog img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(100, 60, 50, 0.08);
+    margin-bottom: 15px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #d98c9c;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #c77d8d;
+}
 }
 
 /* CONTACT */
