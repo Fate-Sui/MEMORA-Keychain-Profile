@@ -43,7 +43,7 @@
         <p>Custom - (Coming soon)</p>
         <div class="catalog">
         <h3>Katalog</h3>
-            <img alt="katalog MEMORA" src="https://github.com/user-attachments/assets/2be59584-1425-45ff-8606-31475b1a99fd" />
+            <img width="300" height="400" alt="katalog MEMORA" src="https://github.com/user-attachments/assets/5b4f82c3-adf0-4e80-96dc-a1b74b7fce4b" />
         </div>
     </section>
     <section id="contact">
