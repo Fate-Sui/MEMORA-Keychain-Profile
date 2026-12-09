@@ -269,25 +269,3 @@ img {
         max-width: 260px;
     }
 }
-
-/* Khusus laptop */
-@media (min-width: 769px) {
-
-    #products {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        align-items: stretch;
-    }
-
-    #products h2 {
-        width: 100%;
-    }
-
-    #products p {
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-    }
-}
