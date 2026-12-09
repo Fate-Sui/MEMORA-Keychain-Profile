@@ -168,6 +168,7 @@ section h2 {
 
 #products p {
     display: inline-block;
+    vertical-align: top;
     background-color: white;
     padding: 30px 40px;
     margin: 15px;
