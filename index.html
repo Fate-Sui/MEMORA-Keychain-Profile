@@ -34,7 +34,7 @@
         <p>Basic - Rp5.000</p>
         <p>
             <img alt="contoh beads" src="https://github.com/user-attachments/assets/c1d7d837-a6f4-4023-acb9-3bb14dca41df" />
-            Beads - Rp15.000
+            Bag charm - Rp15.000
         </p>
         <p>Custom - (Coming soon)</p>
     </section>
