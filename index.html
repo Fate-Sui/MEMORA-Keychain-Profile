@@ -36,7 +36,7 @@
             <img alt="contoh beads" src="https://github.com/user-attachments/assets/c1d7d837-a6f4-4023-acb9-3bb14dca41df" />
             Beads - Rp15.000
         </p>
-        <p>Custom - Coming soon</p>
+        <p>Custom - (Coming soon)</p>
     </section>
     <section id="contact">
         <h2>Contact Us</h2>
