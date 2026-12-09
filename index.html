@@ -24,9 +24,10 @@
     <section id="about">
         <h2>About MEMORA</h2>
         <p>
-            MEMORA adalah brand handmade accessories
-            yang menghadirkan berbagai charm unik
-            dan personal untuk setiap pelanggan.
+            MEMORA hadir sebagai usaha yang bergerak di bidang aksesori handmade, khususnya gantungan kunci dan bag charm yang dibuat menggunakan tali kepang, manik-manik, serta berbagai ornamen dekoratif. Produk MEMORA dibuat dengan mengutamakan variasi desain, kreativitas, dan kerapian dalam proses pembuatannya.
+        </p>
+        <p>
+            MEMORA didirikan sebagai bentuk pengembangan kreativitas sekaligus kesempatan untuk membangun usaha di bidang aksesori. Melalui usaha ini, tim ingin menghadirkan produk handmade yang menarik dan terjangkau bagi target konsumennya. Ke depannya, MEMORA memiliki peluang untuk mengembangkan variasi produk, memperluas jangkauan pemasaran, meningkatkan kapasitas produksi, serta membangun tempat usaha dan sistem operasional yang lebih terorganisasi. Dengan perencanaan dan pengelolaan usaha yang baik, MEMORA diharapkan dapat berkembang menjadi bisnis aksesori lokal yang mampu bertahan dan bersaing dalam jangka panjang.
         </p>
     </section>
     <section id="products">
