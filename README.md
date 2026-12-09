@@ -40,6 +40,10 @@
             Bag charm - Rp15.000
         </p>
         <p>Custom - (Coming soon)</p>
+        <div class="catalog">
+        <h3>Katalog</h3>
+            <img alt="katalog MEMORA" src="https://github.com/user-attachments/assets/2be59584-1425-45ff-8606-31475b1a99fd" />
+        </div>
     </section>
     <section id="contact">
         <h2>Contact Us</h2>
